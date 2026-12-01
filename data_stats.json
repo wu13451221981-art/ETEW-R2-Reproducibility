@@ -1,0 +1,38 @@
+{
+  "counts": {
+    "load_r1_kw": {
+      "missing": 4,
+      "negative_below_minus_one": 0,
+      "small_negative": 0
+    },
+    "load_r2_kw": {
+      "missing": 12,
+      "negative_below_minus_one": 0,
+      "small_negative": 0
+    },
+    "pv_r1_kw": {
+      "missing": 4,
+      "negative_below_minus_one": 0,
+      "small_negative": 991
+    },
+    "pv_r2_kw": {
+      "missing": 12,
+      "negative_below_minus_one": 0,
+      "small_negative": 18749
+    }
+  },
+  "records": 35040,
+  "load_mean": 672.8306910958904,
+  "load_min": 317.637,
+  "load_max": 895.9200000000001,
+  "pv_mean": 108.15976284246575,
+  "pv_max": 554.481,
+  "load_energy_kwh": 5893996.854,
+  "pv_energy_kwh": 947479.5225,
+  "measured_pv_share": 0.160753313238874,
+  "scale80": 4.9765692779919695,
+  "representative": {
+    "records": 96,
+    "unscaled_ramp_max": 192.23200000000003
+  }
+}

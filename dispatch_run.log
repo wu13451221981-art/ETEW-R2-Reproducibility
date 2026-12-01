@@ -1,0 +1,41 @@
+threshold fixed 0.03 validation rows 210
+test 2018-11-01
+test 2018-11-03
+test 2018-11-05
+test 2018-11-07
+test 2018-11-09
+test 2018-11-11
+test 2018-11-13
+test 2018-11-15
+test 2018-11-17
+test 2018-11-19
+test 2018-11-21
+test 2018-11-23
+test 2018-11-25
+test 2018-11-27
+test 2018-11-29
+test 2018-12-01
+test 2018-12-03
+test 2018-12-05
+test 2018-12-07
+test 2018-12-09
+test 2018-12-11
+test 2018-12-13
+test 2018-12-15
+test 2018-12-17
+test 2018-12-19
+test 2018-12-21
+test 2018-12-23
+test 2018-12-25
+test 2018-12-27
+test 2018-12-29
+robustness loss 0 0.08
+robustness loss 0.05 0.08
+robustness loss 0.1 0.08
+robustness loss 0.2 0.08
+robustness loss 0.3 0.08
+robustness latency 0.1 0.08
+robustness latency 0.1 0.5
+robustness latency 0.1 1.0
+robustness latency 0.1 2.0
+completed seconds 94.03

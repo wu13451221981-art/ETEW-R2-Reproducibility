@@ -1,0 +1,33 @@
+{
+  "repository_commit": "6e93b01e7e3f003e81a86fbcac810360dee7ebaf",
+  "files": [
+    {
+      "file": "EastCampus.csv",
+      "path": "Data Files/BuildingLoad/EastCampus.csv",
+      "url": "https://raw.githubusercontent.com/sushilsilwal3/UCSD-Microgrid-Database/6e93b01e7e3f003e81a86fbcac810360dee7ebaf/Data%20Files/BuildingLoad/EastCampus.csv",
+      "sha256": "6e14af32567908e315c20504d3dc901b5e8a4c2de9a2a7271876ade97f9d5b2f",
+      "bytes": 2875741
+    },
+    {
+      "file": "GeiselLibrary.csv",
+      "path": "Data Files/BuildingLoad/GeiselLibrary.csv",
+      "url": "https://raw.githubusercontent.com/sushilsilwal3/UCSD-Microgrid-Database/6e93b01e7e3f003e81a86fbcac810360dee7ebaf/Data%20Files/BuildingLoad/GeiselLibrary.csv",
+      "sha256": "141855ea5bb74fd42af8b829aeadab6e54fd19edd0cbf7d149fa709ab323f2d2",
+      "bytes": 2762657
+    },
+    {
+      "file": "HopkinsParkingPV.csv",
+      "path": "Data Files/PVGenerator/HopkinsParkingPV.csv",
+      "url": "https://raw.githubusercontent.com/sushilsilwal3/UCSD-Microgrid-Database/6e93b01e7e3f003e81a86fbcac810360dee7ebaf/Data%20Files/PVGenerator/HopkinsParkingPV.csv",
+      "sha256": "d47e12128f591fc182dca66155261278322c392d7de42caa8012ceb63f615933",
+      "bytes": 3737929
+    },
+    {
+      "file": "TradeStreetPV.csv",
+      "path": "Data Files/Trade Street Off-campus Microgrid/TradeStreetPV.csv",
+      "url": "https://raw.githubusercontent.com/sushilsilwal3/UCSD-Microgrid-Database/6e93b01e7e3f003e81a86fbcac810360dee7ebaf/Data%20Files/Trade%20Street%20Off-campus%20Microgrid/TradeStreetPV.csv",
+      "sha256": "3f263b41aee25ff68fa00a5f6bbeafa5a20dd9180f682ccdcbae54222ce33545",
+      "bytes": 2942749
+    }
+  ]
+}

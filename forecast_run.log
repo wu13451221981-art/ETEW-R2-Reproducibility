@@ -1,0 +1,122 @@
+split sizes {'train': 706, 'val': 88, 'cal': 91, 'test': 181}
+TCN 1 validation 54.196 seconds 0.15
+TCN 2 validation 44.983 seconds 0.19
+TCN 3 validation 34.8494 seconds 0.14
+TCN 4 validation 30.7297 seconds 0.15
+TCN 5 validation 28.9805 seconds 0.14
+TCN 6 validation 28.3721 seconds 0.14
+TCN 7 validation 28.5263 seconds 0.15
+TCN 8 validation 27.4873 seconds 0.12
+TCN 9 validation 27.1544 seconds 0.11
+TCN 10 validation 26.4444 seconds 0.13
+TCN 11 validation 26.0141 seconds 0.12
+TCN 12 validation 26.1095 seconds 0.12
+TCN 13 validation 26.0219 seconds 0.13
+TCN 14 validation 26.3865 seconds 0.11
+TCN 15 validation 25.4952 seconds 0.12
+TCN 16 validation 24.967 seconds 0.13
+TCN 17 validation 25.2792 seconds 0.14
+TCN 18 validation 25.6524 seconds 0.2
+TCN 19 validation 24.9685 seconds 0.19
+TCN 20 validation 24.7029 seconds 0.19
+TCN 21 validation 24.9053 seconds 0.14
+TCN 22 validation 25.0222 seconds 0.15
+TCN 23 validation 24.5719 seconds 0.12
+TCN 24 validation 24.8632 seconds 0.13
+TCN 25 validation 24.3177 seconds 0.12
+TCN 26 validation 24.3209 seconds 0.1
+TCN 27 validation 24.2592 seconds 0.13
+TCN 28 validation 24.2377 seconds 0.11
+TCN 29 validation 24.4508 seconds 0.1
+TCN 30 validation 24.2936 seconds 0.1
+TCN 31 validation 23.142 seconds 0.1
+TCN 32 validation 24.0821 seconds 0.13
+TCN 33 validation 23.796 seconds 0.13
+TCN 34 validation 23.8036 seconds 0.22
+TCN 35 validation 24.0239 seconds 0.12
+TCN 36 validation 23.2294 seconds 0.1
+TCN 37 validation 23.8333 seconds 0.12
+TCN 38 validation 23.3611 seconds 0.1
+TCN 39 validation 24.0307 seconds 0.11
+best TCN 31 23.141963958740234
+MT-NSS 1 validation 51.5875 seconds 0.1
+MT-NSS 2 validation 40.1477 seconds 0.11
+MT-NSS 3 validation 31.7911 seconds 0.11
+MT-NSS 4 validation 29.4259 seconds 0.12
+MT-NSS 5 validation 27.6954 seconds 0.12
+MT-NSS 6 validation 27.0125 seconds 0.1
+MT-NSS 7 validation 26.991 seconds 0.11
+MT-NSS 8 validation 26.399 seconds 0.1
+MT-NSS 9 validation 26.085 seconds 0.12
+MT-NSS 10 validation 25.3804 seconds 0.11
+MT-NSS 11 validation 25.2129 seconds 0.1
+MT-NSS 12 validation 25.4437 seconds 0.1
+MT-NSS 13 validation 25.4172 seconds 0.1
+MT-NSS 14 validation 25.5271 seconds 0.1
+MT-NSS 15 validation 24.7504 seconds 0.1
+MT-NSS 16 validation 24.4223 seconds 0.1
+MT-NSS 17 validation 24.6287 seconds 0.1
+MT-NSS 18 validation 24.9011 seconds 0.1
+MT-NSS 19 validation 24.3829 seconds 0.1
+MT-NSS 20 validation 24.1861 seconds 0.1
+MT-NSS 21 validation 24.3831 seconds 0.11
+MT-NSS 22 validation 24.2439 seconds 0.09
+MT-NSS 23 validation 23.7779 seconds 0.1
+MT-NSS 24 validation 23.9578 seconds 0.1
+MT-NSS 25 validation 23.4864 seconds 0.1
+MT-NSS 26 validation 23.3721 seconds 0.1
+MT-NSS 27 validation 23.5277 seconds 0.1
+MT-NSS 28 validation 23.3365 seconds 0.1
+MT-NSS 29 validation 23.4898 seconds 0.11
+MT-NSS 30 validation 23.2863 seconds 0.11
+MT-NSS 31 validation 22.7069 seconds 0.16
+MT-NSS 32 validation 23.3402 seconds 0.16
+MT-NSS 33 validation 23.0595 seconds 0.14
+MT-NSS 34 validation 22.7047 seconds 0.11
+MT-NSS 35 validation 23.3172 seconds 0.1
+MT-NSS 36 validation 22.6223 seconds 0.1
+MT-NSS 37 validation 23.1851 seconds 0.09
+MT-NSS 38 validation 22.7227 seconds 0.1
+MT-NSS 39 validation 23.3325 seconds 0.11
+MT-NSS 40 validation 23.1192 seconds 0.11
+MT-NSS 41 validation 22.4834 seconds 0.13
+MT-NSS 42 validation 22.5734 seconds 0.12
+MT-NSS 43 validation 22.2746 seconds 0.1
+MT-NSS 44 validation 22.3872 seconds 0.1
+MT-NSS 45 validation 22.6106 seconds 0.1
+MT-NSS 46 validation 22.3954 seconds 0.09
+MT-NSS 47 validation 22.1633 seconds 0.1
+MT-NSS 48 validation 22.5642 seconds 0.1
+MT-NSS 49 validation 22.258 seconds 0.13
+MT-NSS 50 validation 22.4434 seconds 0.11
+MT-NSS 51 validation 22.5427 seconds 0.1
+MT-NSS 52 validation 22.4568 seconds 0.09
+MT-NSS 53 validation 22.2458 seconds 0.09
+MT-NSS 54 validation 21.9932 seconds 0.1
+MT-NSS 55 validation 22.122 seconds 0.1
+MT-NSS 56 validation 22.5418 seconds 0.1
+MT-NSS 57 validation 21.8946 seconds 0.1
+MT-NSS 58 validation 22.0036 seconds 0.1
+MT-NSS 59 validation 22.5944 seconds 0.11
+MT-NSS 60 validation 21.8111 seconds 0.1
+best MT-NSS 60 21.81110382080078
+{
+  "seed": 20261126,
+  "splits": {
+    "train": 706,
+    "val": 88,
+    "cal": 91,
+    "test": 181
+  },
+  "calibration_rank": 83,
+  "coverage": {
+    "net_nominal": 0.860036832412523,
+    "net_inflated": 0.8844958563535912
+  },
+  "weight_means": [
+    0.4375,
+    0.5416666865348816,
+    0.46875,
+    0.4375
+  ]
+}

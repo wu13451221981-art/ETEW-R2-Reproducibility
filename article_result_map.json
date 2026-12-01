@@ -1,0 +1,82 @@
+{
+  "Table 1": [
+    "data_stats.json",
+    "run/forecast_origins.csv"
+  ],
+  "Table 2": [
+    "run/selection.json",
+    "run/validation_thresholds.csv",
+    "dispatch.py"
+  ],
+  "Table 3": [
+    "run/forecast_metrics.csv",
+    "run/forecasts.npz"
+  ],
+  "Table 4": [
+    "run/main_runs.csv",
+    "run/dispatch_all_methods.csv.gz"
+  ],
+  "Table 5": [
+    "run/test_threshold_runs.csv",
+    "run/threshold_test_intervals.csv.gz"
+  ],
+  "Table 6": [
+    "run/ablation_runs.csv",
+    "run/ablation_intervals.csv.gz"
+  ],
+  "Table 7": [
+    "run/penetration_runs.csv",
+    "run/penetration_intervals.csv.gz"
+  ],
+  "Table 8": [
+    "run/robustness_runs.csv",
+    "run/robustness_intervals.csv.gz",
+    "run/robustness_semantic_summary.csv"
+  ],
+  "Table 9": [
+    "run/scalability_runs.csv"
+  ],
+  "Table 10": [
+    "run/main_runs.csv",
+    "run/representative_Semantic.csv"
+  ],
+  "Table S1": [
+    "run/representative_Semantic.csv",
+    "Table_SI_R2.xlsx"
+  ],
+  "Figure 3": [
+    "run/forecast_horizons.csv"
+  ],
+  "Figure 4": [
+    "measured_2018.csv",
+    "run/forecasts.npz"
+  ],
+  "Figure 5": [
+    "run/representative_Semantic.csv",
+    "make_figures.py",
+    "figures/Fig5.png"
+  ],
+  "Figure 6": [
+    "run/validation_thresholds.csv"
+  ],
+  "Figure 7": [
+    "run/robustness_runs.csv"
+  ],
+  "Figure 8": [
+    "run/representative_Semantic.csv"
+  ],
+  "Section 6.2 / Figure 6 validation": [
+    "run/validation_runs.csv",
+    "run/validation_thresholds.csv",
+    "Table_SI_R2.xlsx"
+  ],
+  "Section 7.1 paired cost tests": [
+    "run/main_runs.csv",
+    "run/statistics.json",
+    "report_metrics.py"
+  ],
+  "Final submission audit": [
+    "verify_submission.py",
+    "run/submission_consistency_audit.json"
+  ]
+}
